@@ -1,0 +1,6 @@
+py -m streamlit run dashboard.py
+
+PUSHING INTO GITHUB":
+git add .
+git commit -m "Update Smart Marketplace project"
+git push
